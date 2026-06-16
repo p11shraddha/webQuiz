@@ -1,0 +1,10 @@
+{
+  "files": {
+    "main.js": "/webQuiz/static/js/main.ffcd775a.js",
+    "index.html": "/webQuiz/index.html",
+    "main.ffcd775a.js.map": "/webQuiz/static/js/main.ffcd775a.js.map"
+  },
+  "entrypoints": [
+    "static/js/main.ffcd775a.js"
+  ]
+}
